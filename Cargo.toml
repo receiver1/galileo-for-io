@@ -1,0 +1,21 @@
+[package]
+name = "galileo"
+version = "0.1.0"
+edition = "2024"
+
+# gpui ломает API между релизами, поэтому версии закреплены точно
+[dependencies]
+gpui = "=0.3.0"
+gpui-component = "=1.0.0"
+gpui_platform = { version = "=0.3.0", features = ["font-kit", "wayland", "x11"] }
+# та же версия, что внутри gpui: картинка фона
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+hidapi = { version = "=2.6.7", default-features = false, features = ["linux-native-basic-udev", "windows-native"] }
+
+# иконка exe; та же версия, что у gpui
+[build-dependencies]
+embed-resource = "3.0"
+
+# Без оптимизации фон готовится десятки секунд
+[profile.dev]
+opt-level = 1
