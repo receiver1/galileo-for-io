@@ -10,6 +10,12 @@ The official configurator runs only in Chromium browsers. Galileo does the same 
 > This is an unofficial project. It is not affiliated with or endorsed by IO.
 > The interface is currently in Russian only.
 
+## Download
+
+Get `galileo.exe` from the [latest release](https://github.com/receiver1/galileo-for-io/releases/latest) (64-bit Windows). There is nothing to install, just run it.
+
+The file is not signed, so Windows may show a SmartScreen warning. To continue, choose "More info", then "Run anyway".
+
 ## Features
 
 **Mouse**
@@ -92,6 +98,8 @@ cargo test
 
 The tests marked `ignored` need a connected device. Some of them write to it and then restore the settings.
 
-## Credits
+## License and credits
+
+The code is under the [MIT license](LICENSE). It does not cover the IO logo or the product images.
 
 The portrait in the icon is from a painting of Galileo Galilei by Justus Sustermans, 1636 ([public domain](https://commons.wikimedia.org/wiki/File:Justus_Sustermans_-_Portrait_of_Galileo_Galilei,_1636.jpg)). The IO name, logo and product images belong to their owners.

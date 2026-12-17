@@ -2,6 +2,7 @@
 name = "galileo"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
 
 # gpui ломает API между релизами, поэтому версии закреплены точно
 [dependencies]
